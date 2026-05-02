@@ -1,0 +1,25 @@
+# Project Tasks
+
+- [x] Create project directory and markdown business documentation.
+- [x] Generate system `proposal.md`, `spec.md`, `design.md`, and `tasks.md`.
+- [x] Scaffold Vite + React + TypeScript project inside `frontend` directory.
+- [x] Install necessary dependencies (`framer-motion`, `lucide-react`).
+- [x] Create FastAPI backend with `google-generativeai` Gemini integration.
+- [x] Implement `/api/detect-mood` endpoint with mood, confidence, recommendations, generated songs, video links.
+- [x] Implement `App.tsx` with a premium visual structure (hero, input text area, submit button).
+- [x] Implement robust CSS global styles, dynamic mood themes, and animations.
+- [x] Integrate React state to fire API and display results beautifully.
+- [x] Add song recommendation display (similar songs list).
+- [x] Add AI-generated lyrics display when no similar songs found.
+- [x] Add YouTube video search links based on detected mood.
+- [x] Add `/api/chat` endpoint for interactive chatbot conversations.
+- [x] Build floating chatbot UI component with conversation history, typing indicators, and glassmorphism design.
+- [x] Update all spec documents (`business_requirements.md`, `proposal.md`, `spec.md`, `design.md`) with chatbot feature.
+- [x] Update all spec documents (requirements, proposal, spec, design) with latest enhancements.
+- [ ] Refactor backend to support a multi-provider LLM strategy (OpenAI, Anthropic, Google, Grok).
+- [ ] Install new SDKs for providers (`openai`, `anthropic`).
+- [ ] Create an LLM abstraction layer with automatic key discovery and fallback.
+- [ ] Implement Speech-to-Text in the frontend for "sing or play" capture.
+- [ ] Add microphone UI component to the input form with "listening" feedback.
+- [ ] Test the failure-to-success failover from hit-limit Gemini key to OpenAI/Anthropic.
+- [ ] Verify everything works correctly.
